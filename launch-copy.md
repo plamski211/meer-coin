@@ -10,8 +10,11 @@
 ## Tagline
 **Always watching.**
 
+## Website
+- **Live:** https://meeronsol.vercel.app
+
 ## X (Twitter)
-- **Handle ideas:** @meercoin · @meeronsol · @lookoutcoin
+- **Handle:** @meeronsol  ·  https://x.com/meeronsol
 - **Bio:**
   > 🦦 The lookout coin. Always watching, never selling. Standing guard over your bags 24/7. $MEER on Solana.
 - **Pinned launch tweet:**
@@ -25,10 +28,12 @@
 
 ## Telegram
 - **Group name:** $MEER — The Lookout
+- **Link:** https://t.me/meeronsol
 - **Pinned message:**
   > Welcome to $MEER 🦦🟠
   > The meerkat is always watching.
   > • Fair launch on pump.fun
+  > • Website: https://meeronsol.vercel.app
   > • CA: [paste at launch]
   > • Be kind, stay vigilant, WAGMI.
 
